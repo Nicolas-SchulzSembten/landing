@@ -1,0 +1,44 @@
+.banner {
+  background-image:
+    linear-gradient(135deg, rgba(5, 8, 22, 0.7), rgba(5, 8, 22, 0.25)),
+    url("../images/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 140px 0;
+}
+
+
+
+
+.banner .container {
+  text-align: center;
+}
+
+.banner h1 {
+  color: #f9fafb;
+  font-size: 52px;
+  margin-bottom: 10px;
+}
+
+.banner h2 {
+  color: #e5e7eb;
+  font-weight: 300;
+  font-size: 24px;
+  opacity: 0.9;
+  max-width: 520px;
+  margin: 0 auto 24px auto; 
+}
+
+@media (max-width: 720px) {
+  .banner {
+    padding: 100px 0;
+  }
+
+  .banner h1 {
+    font-size: 38px;
+  }
+
+  .banner h2 {
+    font-size: 20px;
+  }
+}
